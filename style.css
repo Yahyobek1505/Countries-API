@@ -11,7 +11,7 @@
   --dm-element: #2b3945;
   --dm-bg: #202c37;
   --text: #111517;
-  --input: ##848484;
+  --input: #848484;
   --lbg: #fafafa;
   --bg: #ffffff;
 
@@ -436,4 +436,21 @@ span {
     grid-template-columns: 1fr;
     gap: 2rem;
   }
+}
+
+[hidden] {
+  display: none !important;
+}
+
+.country:focus-visible,
+.border:focus-visible,
+.back-btn:focus-visible {
+  outline: 2px solid var(--text);
+  outline-offset: 4px;
+}
+
+.error {
+  font-size: 1.2rem;
+  text-align: center;
+  padding: 2em 0;
 }
