@@ -1,8 +1,5 @@
 <!DOCTYPE html>
 <html lang="en">
-
-
-
   <head>
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
@@ -12,6 +9,8 @@
     <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;600;800&display=swap"
       rel="stylesheet" />
     <link rel="stylesheet" href="./style.css" />
+    <link rel="preconnect" href="https://www.apicountries.com" />
+    <script src="./script.js" defer></script>
   </head>
 
   <body>
@@ -31,24 +30,15 @@
             <img id="search-icon" class="search-icon" src="icons/search-solid.svg" alt="" />
             <input id="search" class="search" type="text" placeholder="Search for a country..." />
           </div>
-          <!-- <div id="select-region" class="bg-white-primary">
-            <select name="regions" id="region-selector">
-              <option class="selector" value="">Filter by Region</option>
-              <option value="africa">Africa</option>
-              <option value="america">America</option>
-              <option value="asia">Asia</option>
-              <option value="europe">Europe</option>
-              <option value="oceania">Oceania</option>
-            </select>
-          </div> -->
           <div id="filter" class="filter">
             <div class="selector">
               <span>Filter By Region</span>
               <div class="triangle"></div>
             </div>
             <div class="options">
+              <div class="region" data-value="all">All</div>
               <div class="region" data-value="Africa">Africa</div>
-              <div class="region" data-value="Americas">America</div>
+              <div class="region" data-value="Americas">Americas</div>
               <div class="region" data-value="Asia">Asia</div>
               <div class="region" data-value="Europe">Europe</div>
               <div class="region" data-value="Oceania">Oceania</div>
@@ -91,6 +81,5 @@
       </div>
     </main>
   </body>
-  <script src="./script.js"></script>
 
 </html>
